@@ -1,0 +1,137 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+main{
+    width: 100%;
+    height: 100vh;
+    background: radial-gradient(rgba(0, 0, 0, 0.7) 10%, rgba(0, 0, 0, 0.8) 80%), url(image/landing.jpg);
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 140px;
+}
+nav img{
+    width: 150px;
+    height: auto;
+}
+.sign-in{
+    padding: 8px 20px;
+    background-color: rgb(229, 9, 20);
+    border: none;
+    border-radius: 4px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+.container{
+    text-align: center;
+    color: white;
+    margin-top: 6%;    
+}
+h1{
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+    font-size: 3.5rem;
+    margin-bottom: 10px;
+    font-weight: 800;
+}
+h2{
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+    font-size: 1.3rem;
+    margin-bottom: 30px;
+}
+p{
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+    font-size: 1.05rem;
+    margin-bottom: 20px;
+}
+form{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+input{
+    width: 400px;
+    border-radius: 5px;
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 5px 15px;
+    color: #fff;
+    font-size: 1.2rem;
+    border: solid 1px rgb(101, 101, 101);
+}
+input::placeholder{
+    color: rgb(184, 184, 184);
+    font-size: 1.2rem;
+} 
+input:focus{
+    outline: solid 2px #fff;
+    outline-offset: 3px;
+    
+}  
+form button{
+    width: 200px;
+    height: 60px;
+    background-color: rgb(229, 9, 20);
+    border: 1px solid rgb(229, 9, 20);
+    color: #fff;
+    font-size: 1.4rem;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease-in-out;
+}
+form button:hover{
+    background-color: rgb(167, 15, 23);
+}
+i{
+    display: inline-block;
+    font-weight: lighter;
+    padding-left: 10px;
+}
+
+
+@media screen and (max-width: 768px){
+    nav{
+        padding: 30px 30px;
+    }
+    nav img{
+        width: 90px;
+    }
+    .sign-in{
+        padding: 6px 15px;
+        font-size: 0.9rem;
+    }
+    .container{
+        margin-top: 100px;
+    }
+    .container h1{
+        font-size: 2rem;
+        margin-bottom: 8px;
+    }
+    .container h2{
+        font-size: 1.2rem;
+        font-weight: 500;
+        margin-bottom: 20px;
+    }
+    .container p{
+        font-size: 1.1rem;
+        padding: 0px 30px;
+        margin-bottom: 15px;
+    }
+    form{
+        display: block;
+    }
+    form input{
+        width: 350px;
+        height: 50px;
+        margin-bottom: 20px;
+    }
+    form button {
+        width: 170px;
+        height: 50px;
+        font-size: 1.2rem;
+    }
+}   
