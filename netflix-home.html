@@ -5,26 +5,137 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Netflix Clone - Watch Tv Shows Online, Watch Movies Online</title>
     <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 <body>
-    <main>
-        <header>
-            <nav>
-                <img src="image/pngkey.com-spacex-logo-png-1407852.png" alt="">
-                <button class="sign-in">Sign In</button>
-            </nav>
-            <div class="container">
-                <h1>Unlimited movies, TV <br> shows and more</h1>
-                <h2>Starts at N2500. Cancel anytime.</h2>
-                <p>Ready to watch? Enter your email to create or restart your membership.</p>
-                <form action="">
-                    <input type="Email" name="email" placeholder="Email address" required>
-                    <button name="Get Started">Get Started <i class="fa-solid fa-angle-right"></i></button>
-                </form>
+    <header>
+        <nav>
+            <img src="image/pngkey.com-spacex-logo-png-1407852.png" alt="">
+            <button class="sign-in">Sign In</button>
+        </nav>
+        <div class="container">
+            <h1>Unlimited movies, TV <br> shows and more</h1>                <h2>Starts at N2500. Cancel anytime.</h2>
+            <p>Ready to watch? Enter your email to create or restart your membership.</p>
+            <form action="">
+                <input type="Email" name="email" placeholder="Email address" required>
+                <button name="Get Started">Get Started <i class="fa-solid fa-angle-right"></i></button>
+            </form>
+        </div>
+    </header>
+
+    <main class="w-full flex absolute justify-center items-center flex-col bg-[linear-gradient(rgb(17,26,61),rgb(0,0,0)20%)] 
+    rounded-t-[] clip-netflix
+    text-[#fff] bg-gradient-to-r from-purple-500 via-red-500 to-yellow-500 border-t-4 border-blue-500">
+        <section class="w-9/12 mx-auto">
+            <h1>Trending Now</h1>
+            <div class="flex ">
+                <div class="w-[200px] relative text-9xl">
+                    <img src="image/img1.webp" alt="" class="w-[4000px] z-5">
+                    <h2 class="absolute top-40 [text-shadow:_0px_0px_0_#fff,_0px_0px_0_#fff,_0px_-0px_0_#fff,_-0px_-0px_0_#fff] 
+                    [-webkit-text-stroke:1px_#fff] top-s z-20 text-9xls text-[#000] ">1</h2>
+                </div>
+                <div class="w-[200px]">
+                    <img src="image/img2.webp" alt="" class="w-[4000px]">
+                    <h2 class=" absolute top-10 text-black text-10rem">2</h2>
+                </div>
+                <div class="w-[200px]">
+                    <img src="image/img3.webp" alt="" class="w-[4000px]">
+                    <h2>3</h2>
+                </div>
+                <div class="w-[200px]">
+                    <img src="image/img-4.webp" alt="" class="w-[4000px]">
+                    <h2>4</h2>
+                </div>
+                <div class="w-[200px]">
+                    <img src="image/img5.webp" alt="" class="w-[4000px]">
+                    <h2>5</h2>
+                </div>
+                <div class="w-[200px]">
+                    <img src="image/img6.webp" alt="" class="w-[4000px]">
+                    <h2>6</h2>
+                </div>
+                <div class="w-[200px]">
+                    <img src="image/img7.webp" alt="" class="w-[4000px] ">
+                    <h2>7</h2>
+                </div>
+                <div class="w-[200px]">
+                    <img src="image/img8.webp" alt="" class="w-full ">
+                    <h2>8</h2>
+                </div>
+                <div class="w-[200px]">
+                    <img src="image/img9.webp" alt="" class="w-[4000px]">
+                    <h2>9</h2>
+                </div>
+                <div class="w-[200px]">
+                    <img src="image/imgz.webp" alt="" class="w-[4000px] ">
+                    <h2>10</h2>
+                </div>
             </div>
-        </header>
+        </section>
+        <section>
+            <h1>More Reasons to Join</h1>
+            <div>
+                <h2>Enjoy on your TV</h2>
+                <p>Watch on Smart TVs, Playstation, Xbox, 
+                    Chromecast, Apple TV, Blu-ray players, 
+                    and more.</p>
+            </div>
+            <div>
+                <h2>Download your shows to watch offline</h2>
+                <p>Save your favorites 
+                    easily and always have something to watch.</p>
+            </div>
+            <div>
+                <h2>Watch everywhere</h2>
+                <p>Stream unlimited movies and 
+                    TV shows on your phone, tablet, laptop, and TV.</p>
+            </div>
+            <div>
+                <h2>Create profiles for kids</h2>
+                <p>Send kids on adventures with their favorite 
+                    characters in a space made just for 
+                    them — free with your membership.</p>
+            </div>
+        </section>
+
+        <section>
+            <h1>Frequently Asked Questions</h1>
+            <div>
+                <p>What is Netflix?</p>
+
+            </div>
+            <div>
+                <p>How much does Netflix cost?</p>
+                
+            </div>
+            <div>
+                <p>Where can I watch?</p>
+                
+            </div>
+            <div>
+                <p>How do I cancel?</p>
+                
+            </div>
+            <div>
+                <p>What can I watch on Netflix?</p>
+                
+            </div>
+            <div>
+                <p>Is Netflix good for kids?</p>
+                
+            </div>
+        </section>
     </main>
+    <footer>
+            <p>Ready to watch? 
+                Enter your email to create or restart your membership.</p>
+            <form action="">
+                <input type="email" name="email" placeholder="Email address">
+                <button type="submit" name="get-started">Get Started <i class="fa-solid fa-angle-right"></i></button>
+            </form>
+    </footer>
+
     
 </body>
 </html>
